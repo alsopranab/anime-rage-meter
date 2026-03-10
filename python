@@ -1,0 +1,14 @@
+from PIL import Image
+
+faces = {
+    "calm": (0, 200, 0),
+    "annoyed": (200, 200, 0),
+    "angry": (255, 120, 0),
+    "rage": (255, 0, 0)
+}
+
+for name, color in faces.items():
+    img = Image.new("RGB", (300, 300), color)
+    img.save(f"faces/{name}.png")
+
+print("Faces created successfully!")
